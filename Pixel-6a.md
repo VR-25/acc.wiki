@@ -1,3 +1,6 @@
+Edit 2023-08-12: do not use below, it's outdated. check telegram for latest.
+
+
 
 Charging switch: `/sys/devices/platform/google,charger/charge_start_level 0 1`
 
