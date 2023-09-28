@@ -5,3 +5,4 @@
 - Moto G4 Play: battery/charging_enabled 1 0
 - Pixel 6A: /sys/devices/platform/google,charger/charge_start_level 0 1
 - POCO X5 5G: /sys/class/qcom-battery/input_suspend 0 1
+- Redmi Note 8 Ginkgo: battery/charging_enabled 1 0
