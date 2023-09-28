@@ -1,6 +1,7 @@
 - Blackview A90: /proc/mtk_battery_cmd/current_cmd 0::0 0::1
+- Mi 9 Lite: battery/charge_control_limit 0 battery/charge_control_limit_max
+- Mi 9T / Redmi K20: battery/charge_control_limit 0 battery/charge_control_limit_max
+- Mi 10T Pro: battery/charge_control_limit 0 battery/charge_control_limit_max
 - Moto G4 Play: battery/charging_enabled 1 0
 - Pixel 6A: /sys/devices/platform/google,charger/charge_start_level 0 1
-- Mi 9 Lite: battery/charge_control_limit 0 battery/charge_control_limit_max
-- Mi 10T Pro: battery/charge_control_limit 0 battery/charge_control_limit_max
 - POCO X5 5G: /sys/class/qcom-battery/input_suspend 0 1
