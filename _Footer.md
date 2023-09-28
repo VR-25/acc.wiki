@@ -1,1 +1,0 @@
-Redmi K20 / Mi 9T (davinci): battery/charge_control_limit 0 battery/charge_control_limit_max
