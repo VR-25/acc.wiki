@@ -4,4 +4,5 @@
 - Mi 10T Pro: battery/charge_control_limit 0 battery/charge_control_limit_max
 - Moto G4 Play: battery/charging_enabled 1 0
 - POCO X5 5G: /sys/class/qcom-battery/input_suspend 0 1
+- Pixel 7 Pro: gcpm/constant_charge_current_max 3450000 0
 - Redmi Note 8 Ginkgo: battery/charging_enabled 1 0
