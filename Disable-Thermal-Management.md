@@ -1,6 +1,9 @@
 [Some] thermal management programs (e.g., mi_thermald) tend to interfere with charging control tweaks.
 
-The following script creates and installs a Magisk/KernelSU module that disables all userspace thermal management programs.
+ACC pauses mi_thermald dynamically.
+
+If that's not enough, the following script creates and installs a Magisk/KernelSU module that disables all userspace thermal management programs, except those whose names contain the string "qti".
+
 If a bootloop occurs, the module disables itself.
 Still, use at your own risk.
 Paste and run on terminal (as root) to install. Reboot afterwards.
