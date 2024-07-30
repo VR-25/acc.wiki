@@ -6,4 +6,4 @@
 - Pixel 7 Pro: gcpm/constant_charge_current_max 3450000 0
 - POCO X5 5G: /sys/class/qcom-battery/input_suspend 0 1
 - Redmi Note 8 Ginkgo: battery/charging_enabled 1 0
-- Pixel 8 Pro: gcpm/constant_charge_current_max 5940000 0
+- Pixel 8 Pro (Husky): gcpm/constant_charge_current_max 5940000 0
